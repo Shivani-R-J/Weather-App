@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #8863a9, #0f0a44);
+  transition: background 0.6s ease;
+}
+
+/* Wrapper */
+.app-wrapper {
+  position: relative;
+}
+
+/* Card */
+.card {
+  width: 340px;
+  padding: 22px;
+  border-radius: 32px;
+  background: #f8fafc;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.25);
+  display: none;
+  text-align: center;
+}
+
+.card.active {
+  display: block;
+}
+
+/* Header */
+.logo {
+  font-size: 3rem;
+}
+
+.app-name {
+  margin: 6px 0;
+}
+
+.subtitle {
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+/* Search box */
+.search-box {
+  position: relative;
+  width: 100%;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 14px 44px 14px 14px;
+  border-radius: 14px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.search-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+/* Buttons */
+.secondary {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 14px;
+  background: transparent;
+  border: 1px solid #333;
+}
+
+/* Weather screen */
+.back {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  float: left;
+}
+
+.city {
+  margin-top: 10px;
+}
+
+/* HERO */
+.hero {
+  margin: 18px 0;
+  padding: 28px 20px;
+  border-radius: 26px;
+  color: white;
+  transition: background 0.5s ease;
+}
+
+.hero-icon {
+  font-size: 5.5rem;
+}
+
+.temp {
+  font-size: 4rem;
+  margin: 6px 0;
+}
+
+/* Hero themes */
+.hero.sunny {
+  background: linear-gradient(135deg, #fef3c7, #fbbf24);
+}
+
+.hero.cloudy {
+  background: linear-gradient(135deg, #e5e7eb, #9ca3af);
+}
+
+.hero.rainy {
+  background: linear-gradient(135deg, #334155, #0f172a);
+}
+
+.hero.thunder {
+  background: linear-gradient(135deg, #111827, #1f2937);
+  animation: flash 4s infinite;
+}
+
+@keyframes flash {
+  0%, 95%, 100% { filter: brightness(1); }
+  96% { filter: brightness(1.4); }
+}
+
+/* Stats */
+.info {
+  display: flex;
+  justify-content: space-around;
+  margin: 18px 0;
+}
+
+/* Forecast */
+.forecast-title {
+  margin-top: 10px;
+}
+
+.forecast {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.forecast div {
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.forecast div span {
+  font-size: 1.6rem;
+  display: block;
+  margin: 6px 0;
+}
+
+/* Error */
+.error {
+  color: red;
+  margin-top: 10px;
+}
