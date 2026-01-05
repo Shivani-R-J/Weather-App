@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SkyCast</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="app-wrapper">
+
+  <!-- SEARCH SCREEN -->
+  <section id="searchScreen" class="card active">
+    <div class="logo">🌤️</div>
+    <h1 class="app-name">SkyCast</h1>
+    <p class="subtitle">Forecasts that feel right</p>
+
+    <div class="search-box">
+      <input id="cityInput" placeholder="Search city">
+      <span id="searchIcon" class="search-icon">🔍</span>
+    </div>
+
+    <button id="locationBtn" class="secondary">
+      📍 Use My Location
+    </button>
+
+    <p id="errorMsg" class="error"></p>
+  </section>
+
+  <!-- WEATHER SCREEN -->
+  <section id="weatherScreen" class="card">
+    <button id="backBtn" class="back">←</button>
+
+    <h2 id="cityName" class="city"></h2>
+
+    <!-- HERO -->
+    <div id="hero" class="hero">
+      <div id="weatherIcon" class="hero-icon"></div>
+      <h1 id="temperature" class="temp"></h1>
+      <p id="condition" class="condition"></p>
+    </div>
+
+    <!-- STATS -->
+    <div class="info">
+      <div>
+        💧 <span id="humidity"></span><br>
+        <small>Humidity</small>
+      </div>
+      <div>
+        🌬️ <span id="wind"></span><br>
+        <small>Wind</small>
+      </div>
+    </div>
+
+    <!-- FORECAST -->
+    <h3 class="forecast-title">5-Day Forecast</h3>
+    <div id="forecast" class="forecast"></div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
